@@ -3,11 +3,11 @@ I would integrate it in bedside patient assessments, which is not easily done wi
 
 Features needed:
 
-Assign patient identifier
-Assign date
-Save a number of assessments (doesn’t have to be many, 10 will do easily)
-Export data (table, spreadsheet, or similar)
-Export PDF in colour
+- Assign patient identifier
+- Assign date
+- Save a number of assessments (doesn’t have to be many, 10 will do easily)
+- Export data (table, spreadsheet, or similar)
+- Export PDF in colour
  
 With kind regards,
 Thorsten.
